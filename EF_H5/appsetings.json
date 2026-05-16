@@ -1,0 +1,12 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+{
+
+  "ConnectionStrings": {
+
+    "DefaultConnection": "Server=DESKTOP-J9RHBMO;Database=ShopDb;Integrated Security=True;TrustServerCertificate=True;"
+  }
+
+}
